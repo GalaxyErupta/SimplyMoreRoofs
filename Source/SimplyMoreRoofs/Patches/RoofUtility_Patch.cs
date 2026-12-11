@@ -1,5 +1,5 @@
 ﻿using HarmonyLib;
-using Nebulae.RimWorld.UI;
+using Nebulae.RimWorld.Diagnostics;
 using SimplyMoreRoofs.Utilities;
 using System;
 using System.Collections.Generic;
@@ -31,7 +31,7 @@ namespace SimplyMoreRoofs.Patches
                 }
             }
 
-            SMR.DebugLabel.TranspileMessage(patched, typeof(RoofUtility), nameof(RoofUtility.IsAnyCellUnderRoof));
+            SMR.DebugLabel.Transpiler(patched, typeof(RoofUtility), nameof(RoofUtility.IsAnyCellUnderRoof));
         }
     }
 }

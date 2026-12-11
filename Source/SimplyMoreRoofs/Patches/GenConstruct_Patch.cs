@@ -1,5 +1,5 @@
 ﻿using HarmonyLib;
-using Nebulae.RimWorld.UI;
+using Nebulae.RimWorld.Diagnostics;
 using RimWorld;
 using SimplyMoreRoofs.Utilities;
 using System;
@@ -52,7 +52,7 @@ namespace SimplyMoreRoofs.Patches
                 }
             }
 
-            SMR.DebugLabel.TranspileMessage(patched, typeof(GenConstruct), nameof(GenConstruct.CanConstruct));
+            SMR.DebugLabel.Transpiler(patched, typeof(GenConstruct), nameof(GenConstruct.CanConstruct));
         }
 
 

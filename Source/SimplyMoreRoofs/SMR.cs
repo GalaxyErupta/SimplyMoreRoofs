@@ -1,5 +1,5 @@
 ﻿using HarmonyLib;
-using Nebulae.RimWorld.UI;
+using Nebulae.RimWorld;
 using Nebulae.RimWorld.UI.Automation;
 using Nebulae.RimWorld.UI.Controls.Basic;
 using SimplyMoreRoofs.Utilities;
@@ -8,7 +8,7 @@ using Verse;
 
 namespace SimplyMoreRoofs
 {
-    public sealed class SMR : NebulaeMod<SMRSettings>
+    public sealed class SMR : NebMod<SMRSettings>
     {
         public const string DebugLabel = "Simply More Roof";
 

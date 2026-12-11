@@ -8,4 +8,12 @@
 		<li IfModActive="Zal.Spaceports">1.6/_Spaceports</li>
 		<li IfModActive="TradingControl.Tad.Rimworld.Core">1.6/_TradingControl</li>
 	</v1.6>
+	<v1.7>
+		<li>/</li>
+		<li>1.7</li>
+		<li IfModActive="Ludeon.RimWorld.Odyssey">1.7/_Odyssey</li>
+		<li IfModActive="SmashPhil.VehicleFramework">1.7/_VehicleFramework</li>
+		<li IfModActive="Zal.Spaceports">1.7/_Spaceports</li>
+		<li IfModActive="TradingControl.Tad.Rimworld.Core">1.7/_TradingControl</li>
+	</v1.7>
 </loadFolders>

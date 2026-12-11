@@ -1,5 +1,5 @@
 ﻿using HarmonyLib;
-using Nebulae.RimWorld.UI;
+using Nebulae.RimWorld.Diagnostics;
 using RimWorld;
 using SimplyMoreRoofs.Utilities;
 using System;
@@ -33,7 +33,7 @@ namespace SimplyMoreRoofs.Patches.VacRoofs
                 }
             }
 
-            SMR.DebugLabel.TranspileMessage(patched, typeof(Building_TurretGun), nameof(Building_TurretGun.GetGizmos));
+            SMR.DebugLabel.Transpiler(patched, typeof(Building_TurretGun), nameof(Building_TurretGun.GetGizmos));
         }
 
 
@@ -57,7 +57,7 @@ namespace SimplyMoreRoofs.Patches.VacRoofs
                 }
             }
 
-            SMR.DebugLabel.TranspileMessage(patched, typeof(Building_TurretGun), nameof(Building_TurretGun.GetInspectString));
+            SMR.DebugLabel.Transpiler(patched, typeof(Building_TurretGun), nameof(Building_TurretGun.GetInspectString));
         }
 
         [HarmonyPatch(nameof(Building_TurretGun.TryStartShootSomething))]
@@ -85,7 +85,7 @@ namespace SimplyMoreRoofs.Patches.VacRoofs
                 }
             }
 
-            SMR.DebugLabel.TranspileMessage(patched, typeof(Building_TurretGun), nameof(Building_TurretGun.TryStartShootSomething));
+            SMR.DebugLabel.Transpiler(patched, typeof(Building_TurretGun), nameof(Building_TurretGun.TryStartShootSomething));
         }
     }
 }

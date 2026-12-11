@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="SMR_RoofBuilderBase">
+        <defName>SMR_VacBarrierRoofBuilder</defName>
+        <label>vac barrier roof</label>
+        <description>A nanomachine-composed, transparent roof that functions as a standard roof while allowing aircraft and projectiles passage.\nRequires connection to at least one support node to maintain elevation, or the nanomachines may "go rogue".\n\nThese nanomachines harvest energy from all kinds of gravitational waves, requiring no power consumption.</description>
+        <uiIconPath>UI/SMR_VacBarrierRoof</uiIconPath>
+        <uiOrder>10</uiOrder>
+
+        <comps>
+            <li Class="SimplyMoreRoofs.ThingComps.Properties_AsRoofAfterBuild">
+                <roofDef>SMR_VacBarrierRoof</roofDef>
+            </li>
+        </comps>
+
+        <costList>
+            <Plasteel>4</Plasteel>
+        </costList>
+
+        <researchPrerequisites>
+            <li>StandardGravtech</li>
+        </researchPrerequisites>
+    </ThingDef>
+
+    <ThingDef ParentName="SMR_RoofBuilderBase">
+        <defName>SMR_AdvancedVacBarrierRoofBuilder</defName>
+        <label>advanced vac barrier roof</label>
+        <description>A nanomachine-composed, transparent roof with thick roof-level durability that allows aircraft and projectiles passage.\nRequires connection to at least one support node to maintain elevation, or the nanomachines may "go rogue".\n\nThese nanomachines harvest energy from all kinds of gravitational waves, requiring no power consumption.</description>
+        <uiIconPath>UI/SMR_AdvancedVacBarrierRoof</uiIconPath>
+        <uiOrder>15</uiOrder>
+
+        <comps>
+            <li Class="SimplyMoreRoofs.ThingComps.Properties_AsRoofAfterBuild">
+                <roofDef>SMR_AdvancedVacBarrierRoof</roofDef>
+            </li>
+        </comps>
+
+        <costList>
+            <Plasteel>7</Plasteel>
+        </costList>
+
+        <researchPrerequisites>
+            <li>AdvancedGravtech</li>
+        </researchPrerequisites>
+    </ThingDef>
+
+</Defs>

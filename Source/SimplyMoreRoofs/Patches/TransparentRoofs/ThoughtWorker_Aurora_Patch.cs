@@ -1,5 +1,5 @@
 ﻿using HarmonyLib;
-using Nebulae.RimWorld.UI;
+using Nebulae.RimWorld.Diagnostics;
 using RimWorld;
 using SimplyMoreRoofs.Utilities;
 using System;
@@ -31,7 +31,7 @@ namespace SimplyMoreRoofs.Patches.TransparentRoofs
                 }
             }
 
-            SMR.DebugLabel.TranspileMessage(patched, typeof(ThoughtWorker), "CurrentStateInternal");
+            SMR.DebugLabel.Transpiler(patched, typeof(ThoughtWorker), "CurrentStateInternal");
         }
     }
 }

@@ -1,11 +1,11 @@
-﻿using Nebulae.RimWorld.UI;
+﻿using Nebulae.RimWorld;
 using Nebulae.RimWorld.UI.Automation.Attributes;
 using Verse;
 
 namespace SimplyMoreRoofs
 {
     [LayoutModel("SMR.Settings")]
-    public sealed class SMRSettings : NebulaeModSettings<SMRSettings>
+    public sealed class SMRSettings : NebModSettings<SMRSettings>
     {
         [BooleanEntry]
         public bool AllowRemoveAnyRoof = false;

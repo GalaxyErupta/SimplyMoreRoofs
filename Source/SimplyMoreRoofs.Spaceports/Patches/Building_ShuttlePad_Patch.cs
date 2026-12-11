@@ -1,6 +1,6 @@
 ﻿using HarmonyLib;
 using SimplyMoreRoofs.Utilities;
-using Spaceports.Buildings;
+using System;
 using Verse;
 
 namespace SimplyMoreRoofs.Spaceports.Patches
@@ -10,12 +10,19 @@ namespace SimplyMoreRoofs.Spaceports.Patches
     {
         static Building_ShuttlePad_Patch()
         {
-            new Harmony("Nebulae.SimplyMoreRoofs.Spaceports").Patch(AccessTools.Method(typeof(Building_ShuttlePad), nameof(Building_ShuttlePad.IsUnroofed)),
+            var target = AccessTools.Method("Spaceports.Buildings.Building_ShuttlePad:IsUnroofed", Type.EmptyTypes);
+            if (target is null || target.ReturnType != typeof(bool) || target.IsStatic)
+            {
+                Log.Warning("[Simply More Roofs] Could not patch Spaceports shuttle pads because IsUnroofed was not found with the expected signature.");
+                return;
+            }
+
+            new Harmony("Nebulae.SimplyMoreRoofs.Spaceports").Patch(target,
                 postfix: new HarmonyMethod(typeof(Building_ShuttlePad_Patch), nameof(IsUnroofedPostfix)));
         }
 
 
-        public static void IsUnroofedPostfix(Building_ShuttlePad __instance, ref bool __result)
+        public static void IsUnroofedPostfix(Building __instance, ref bool __result)
         {
             if (__result)
             {

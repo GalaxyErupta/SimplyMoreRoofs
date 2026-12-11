@@ -1,5 +1,5 @@
 ﻿using HarmonyLib;
-using Nebulae.RimWorld.UI;
+using Nebulae.RimWorld.Diagnostics;
 using RimWorld;
 using SimplyMoreRoofs.Utilities;
 using System;
@@ -31,7 +31,7 @@ namespace SimplyMoreRoofs.Patches
                 }
             }
 
-            SMR.DebugLabel.TranspileMessage(patched, typeof(CompPowerPlantSolar), "RoofedPowerOutputFactor");
+            SMR.DebugLabel.Transpiler(patched, typeof(CompPowerPlantSolar), "RoofedPowerOutputFactor");
         }
     }
 }

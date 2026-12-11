@@ -1,5 +1,5 @@
 ﻿using HarmonyLib;
-using Nebulae.RimWorld.UI;
+using Nebulae.RimWorld.Diagnostics;
 using RimWorld;
 using SimplyMoreRoofs.Utilities;
 using System;
@@ -47,7 +47,7 @@ namespace SimplyMoreRoofs.Patches.VacRoofs
                 }
             }
 
-            SMR.DebugLabel.TranspileMessage(patched, typeof(GravshipUtility), nameof(GravshipUtility.PreLaunchConfirmation));
+            SMR.DebugLabel.Transpiler(patched, typeof(GravshipUtility), nameof(GravshipUtility.PreLaunchConfirmation));
         }
     }
 }

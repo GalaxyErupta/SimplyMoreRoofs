@@ -1,5 +1,5 @@
 ﻿using HarmonyLib;
-using Nebulae.RimWorld.UI;
+using Nebulae.RimWorld.Diagnostics;
 using RimWorld;
 using SimplyMoreRoofs.Utilities;
 using System;
@@ -32,7 +32,7 @@ namespace SimplyMoreRoofs.Patches.VacRoofs
                 }
             }
 
-            SMR.DebugLabel.TranspileMessage(patched, typeof(DropCellFinder), nameof(DropCellFinder.CanPhysicallyDropInto));
+            SMR.DebugLabel.Transpiler(patched, typeof(DropCellFinder), nameof(DropCellFinder.CanPhysicallyDropInto));
         }
 
 

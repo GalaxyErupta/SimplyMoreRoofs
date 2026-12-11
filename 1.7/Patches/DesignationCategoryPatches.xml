@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/DesignationCategoryDef[defName="Zone"]/specialDesignatorClasses/li[text()="Designator_AreaBuildRoof"]</xpath>
+        <value>
+            <li>SimplyMoreRoofs.Designators.RoofBuild</li>
+        </value>
+    </Operation>
+    
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/DesignationCategoryDef[defName="Zone"]/specialDesignatorClasses/li[text()="Designator_AreaNoRoof"]</xpath>
+        <value>
+            <li>SimplyMoreRoofs.Designators.AreaNoAnyRoof</li>
+        </value>
+    </Operation>
+
+</Patch>

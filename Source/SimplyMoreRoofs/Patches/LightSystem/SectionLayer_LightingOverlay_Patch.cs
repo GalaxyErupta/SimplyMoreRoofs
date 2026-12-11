@@ -1,5 +1,5 @@
 ﻿using HarmonyLib;
-using Nebulae.RimWorld.UI;
+using Nebulae.RimWorld.Diagnostics;
 using SimplyMoreRoofs.Utilities;
 using System;
 using System.Collections.Generic;
@@ -49,7 +49,7 @@ namespace SimplyMoreRoofs.Patches.LightSystem
                 }
             }
 
-            SMR.DebugLabel.TranspileMessage(firstPointPatched && secondPointPatched, typeof(SectionLayer_LightingOverlay), "GenerateLightingOverlay");
+            SMR.DebugLabel.Transpiler(firstPointPatched && secondPointPatched, typeof(SectionLayer_LightingOverlay), "GenerateLightingOverlay");
         }
     }
 }
