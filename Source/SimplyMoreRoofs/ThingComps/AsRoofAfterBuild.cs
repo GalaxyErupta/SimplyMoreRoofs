@@ -1,4 +1,4 @@
-﻿using RimWorld;
+using RimWorld;
 using SimplyMoreRoofs.Utilities;
 using Verse;
 
@@ -53,6 +53,7 @@ namespace SimplyMoreRoofs.ThingComps
                     MoteMaker.PlaceTempRoof(loc, map);
                 }
 
+                map.areaManager.BuildRoof[loc] = false;
                 parent.Destroy();
             }
         }
