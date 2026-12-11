@@ -1,4 +1,4 @@
-﻿using RimWorld;
+using RimWorld;
 using SimplyMoreRoofs.Utilities;
 using UnityEngine;
 using Verse;
@@ -49,7 +49,7 @@ namespace SimplyMoreRoofs.Designators
             }
 
             var areas = Map.areaManager;
-            areas.BuildRoof[c] = true;
+            areas.BuildRoof[c] = false;
             areas.NoRoof[c] = false;
         }
 
